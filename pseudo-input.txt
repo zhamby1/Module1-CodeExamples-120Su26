@@ -1,0 +1,12 @@
+//comments can be represented by // or #
+
+start
+
+    //this is the text you use to grab input
+    input my_number
+
+    doubled_number = my_number * 2
+    
+    output doubled_number
+
+stop

@@ -1,0 +1,6 @@
+start
+
+    input first_name
+    output "Happy Birthday " + first_name
+
+stop

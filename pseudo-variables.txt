@@ -1,0 +1,9 @@
+start
+
+first_number = 10
+second number = 20
+
+total = first_number + second_number
+output "Your total is " + total
+
+stop

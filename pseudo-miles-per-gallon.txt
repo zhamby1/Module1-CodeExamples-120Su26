@@ -1,0 +1,13 @@
+start
+
+    //input section
+    input miles_traveled prompt
+    input gallons_used
+
+    //processing section
+    miles_per_gallon = miles_traveled / gallons_used
+
+    //output section
+    output miles_per_gallon
+
+stop
